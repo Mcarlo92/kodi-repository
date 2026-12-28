@@ -4,7 +4,7 @@ Repository personale per Kodi che distribuisce Stream4Me BETA (`plugin.video.s4m
 
 ## Installazione
 
-1. Scarica sul dispositivo Kodi il [pacchetto del repository](https://mcarlo92.github.io/kodi-repository/repository.mcarlo92.kodi-repository-1.0.0.zip).
+1. Scarica sul dispositivo Kodi il [pacchetto del repository](https://mcarlo92.github.io/kodi-repository/repository.mcarlo92.kodi-repository/repository.mcarlo92.kodi-repository-1.0.0.zip).
 2. In Kodi, abilita **Origini sconosciute** se richiesto: **Impostazioni → Sistema → Add-on**.
 3. Apri **Add-on → Installa da un file zip**, seleziona il file scaricato e attendi la conferma di installazione del repository.
 4. Seleziona **Installa da repository → Mcarlo92 Kodi Repository → Add-on video → Stream4Me BETA → Installa**.
