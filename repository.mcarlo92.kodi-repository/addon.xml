@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addon id="repository.mcarlo92.kodi-repository"
        name="Mcarlo92 Kodi Repository"
-       version="1.0.0"
+       version="1.0.1"
        provider-name="Mcarlo92">
   <extension point="xbmc.addon.repository" name="Mcarlo92 Kodi Repository">
     <dir>
-      <info compressed="false">https://mcarlo92.github.io/kodi-repository/addons.xml</info>
-      <checksum>https://mcarlo92.github.io/kodi-repository/addons.xml.md5</checksum>
-      <datadir zip="true">https://mcarlo92.github.io/kodi-repository/</datadir>
+      <info compressed="false">https://mcarlo92.github.io/kodi-repository/repo/addons.xml</info>
+      <checksum>https://mcarlo92.github.io/kodi-repository/repo/addons.xml.md5</checksum>
+      <datadir zip="true">https://mcarlo92.github.io/kodi-repository/repo/</datadir>
     </dir>
   </extension>
   <extension point="xbmc.addon.metadata">
