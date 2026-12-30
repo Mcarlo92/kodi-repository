@@ -1,6 +1,6 @@
 # Repository Kodi di Mcarlo92
 
-Repository personale per Kodi che distribuisce Stream4Me BETA (`plugin.video.s4me`) versione **1.7.9**.
+Repository personale per Kodi che distribuisce Stream4Me BETA (`plugin.video.s4me`) versione **1.7.10**.
 
 ## Installazione
 
@@ -13,6 +13,6 @@ Kodi risolve la dipendenza obbligatoria `script.module.web-pdb` tramite il repos
 
 ## Sorgente e licenza
 
-Il pacchetto Stream4Me è costruito dal commit [`43ab3ca5da3ea04e87b6539aedf60da9cb4d574a`](https://github.com/Mcarlo92/addon/commit/43ab3ca5da3ea04e87b6539aedf60da9cb4d574a) del fork `Mcarlo92/addon`, branch `mcarlo92-mark-videos-as-watched`. Il codice e gli avvisi originali sono inclusi senza modifiche; la licenza GPL v3 è nel pacchetto e nel file `LICENSE`.
+Il pacchetto Stream4Me è costruito dal commit [`e76fc1fd144d2efde017363d593f10316fef0596`](https://github.com/Mcarlo92/addon/commit/e76fc1fd144d2efde017363d593f10316fef0596) del fork `Mcarlo92/addon`. Il codice e gli avvisi originali sono inclusi senza modifiche; la licenza GPL v3 è nel pacchetto e nel file `LICENSE`.
 
 La repository Kodi è ospitata su [GitHub Pages](https://mcarlo92.github.io/kodi-repository/); l'indice file e il pacchetto di installazione sono disponibili nella [sorgente Kodi](https://mcarlo92.github.io/kodi-repository/repo/).
